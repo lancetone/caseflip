@@ -1,0 +1,1100 @@
+Fetching page 1 to determine total count...
+Total items: 30000
+Page 2 (raw:20)... +20 (total:40/30000)
+Page 3 (raw:40)... +20 (total:60/30000)
+Page 4 (raw:60)... +20 (total:80/30000)
+Page 5 (raw:80)... +20 (total:100/30000)
+Page 6 (raw:100)... +20 (total:120/30000)
+Page 7 (raw:120)... +20 (total:140/30000)
+Page 8 (raw:140)... +20 (total:160/30000)
+Page 9 (raw:160)... +20 (total:180/30000)
+Page 10 (raw:180)... +20 (total:200/30000)
+Page 11 (raw:200)... +20 (total:220/30000)
+Page 12 (raw:220)... 
+  Attempt 1/5 page 12: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:240/30000)
+Page 13 (raw:240)... 
+  Attempt 1/5 page 13: <urlopen error _ssl.c:983: The handshake operation timed out>
+
+  Attempt 2/5 page 13: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:260/30000)
+Page 14 (raw:260)... +20 (total:280/30000)
+Page 15 (raw:280)... +20 (total:300/30000)
+Page 16 (raw:300)... +20 (total:320/30000)
+Page 17 (raw:320)... +20 (total:340/30000)
+Page 18 (raw:340)... +20 (total:360/30000)
+Page 19 (raw:360)... +20 (total:380/30000)
+Page 20 (raw:380)... +20 (total:400/30000)
+Page 21 (raw:400)... +20 (total:420/30000)
+Page 22 (raw:420)... +20 (total:440/30000)
+Page 23 (raw:440)... +20 (total:460/30000)
+Page 24 (raw:460)... +20 (total:480/30000)
+Page 25 (raw:480)... +20 (total:500/30000)
+Page 26 (raw:500)... +20 (total:520/30000)
+Page 27 (raw:520)... +20 (total:540/30000)
+Page 28 (raw:540)... +20 (total:560/30000)
+Page 29 (raw:560)... +20 (total:580/30000)
+Page 30 (raw:580)... +20 (total:600/30000)
+Page 31 (raw:600)... +20 (total:620/30000)
+Page 32 (raw:620)... 
+  Attempt 1/5 page 32: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:640/30000)
+Page 33 (raw:640)... +20 (total:660/30000)
+Page 34 (raw:660)... +20 (total:680/30000)
+Page 35 (raw:680)... +20 (total:700/30000)
+Page 36 (raw:700)... +20 (total:720/30000)
+Page 37 (raw:720)... +20 (total:740/30000)
+Page 38 (raw:740)... +20 (total:760/30000)
+Page 39 (raw:760)... +20 (total:780/30000)
+Page 40 (raw:780)... +20 (total:800/30000)
+Page 41 (raw:800)... +20 (total:820/30000)
+Page 42 (raw:820)... +20 (total:840/30000)
+Page 43 (raw:840)... +20 (total:860/30000)
+Page 44 (raw:860)... +20 (total:880/30000)
+Page 45 (raw:880)... +20 (total:900/30000)
+Page 46 (raw:900)... 
+  Attempt 1/5 page 46: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:920/30000)
+Page 47 (raw:920)... 
+  Attempt 1/5 page 47: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 47: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 3/5 page 47: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 4/5 page 47: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 5/5 page 47: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+Error after page 47: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+Saving 920 items (checkpoint)...
+
+=== [临时] 10 个武器箱/胶囊（原始 920 条）===
+  2023年巴黎锦标赛挑战组印花胶囊 | ¥0.0 | Steam:$0.84 | 在售:25339
+  创世终端机密封版 | ¥0.01 | Steam:$2.21 | 在售:16832
+  2025年布达佩斯锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$1.88 | 在售:31632
+  千瓦武器箱 | ¥0.02 | Steam:$2.79 | 在售:64903
+  裂空武器箱 | ¥0.04 | Steam:$6.3 | 在售:34048
+  蛇噬武器箱 | ¥0.04 | Steam:$6.76 | 在售:23230
+  梦魇武器箱 | ¥0.09 | Steam:$15.14 | 在售:77798
+  毁灭之手终端机密封版 | ¥0.13 | Steam:$27.24 | 在售:3350
+  2018年波士顿锦标赛挑战组亲笔签名胶囊 | ¥0.72 | Steam:$114.92 | 在售:272
+  反恐精英 3 号武器箱 | ¥0.93 | Steam:$141.83 | 在售:291
+
+已保存到 /mnt/c/Users/aki/case_wardrobe/backend/cases_cache.json
+Page 47 (raw:920)... +20 (total:940/30000)
+Page 48 (raw:940)... +20 (total:960/30000)
+Page 49 (raw:960)... +20 (total:980/30000)
+Page 50 (raw:980)... +20 (total:1000/30000)
+  >> Checkpoint saved at page 50
+Page 51 (raw:1000)... +20 (total:1020/30000)
+Page 52 (raw:1020)... +20 (total:1040/30000)
+Page 53 (raw:1040)... +20 (total:1060/30000)
+Page 54 (raw:1060)... +20 (total:1080/30000)
+Page 55 (raw:1080)... +20 (total:1100/30000)
+Page 56 (raw:1100)... +20 (total:1120/30000)
+Page 57 (raw:1120)... +20 (total:1140/30000)
+Page 58 (raw:1140)... +20 (total:1160/30000)
+Page 59 (raw:1160)... +20 (total:1180/30000)
+Page 60 (raw:1180)... +20 (total:1200/30000)
+Page 61 (raw:1200)... +20 (total:1220/30000)
+Page 62 (raw:1220)... +20 (total:1240/30000)
+Page 63 (raw:1240)... +20 (total:1260/30000)
+Page 64 (raw:1260)... +20 (total:1280/30000)
+Page 65 (raw:1280)... +20 (total:1300/30000)
+Page 66 (raw:1300)... +20 (total:1320/30000)
+Page 67 (raw:1320)... +20 (total:1340/30000)
+Page 68 (raw:1340)... +20 (total:1360/30000)
+Page 69 (raw:1360)... 
+  Attempt 1/5 page 69: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1380/30000)
+Page 70 (raw:1380)... +20 (total:1400/30000)
+Page 71 (raw:1400)... +20 (total:1420/30000)
+Page 72 (raw:1420)... +20 (total:1440/30000)
+Page 73 (raw:1440)... +20 (total:1460/30000)
+Page 74 (raw:1460)... +20 (total:1480/30000)
+Page 75 (raw:1480)... +20 (total:1500/30000)
+Page 76 (raw:1500)... +20 (total:1520/30000)
+Page 77 (raw:1520)... +20 (total:1540/30000)
+Page 78 (raw:1540)... +20 (total:1560/30000)
+Page 79 (raw:1560)... +20 (total:1580/30000)
+Page 80 (raw:1580)... +20 (total:1600/30000)
+Page 81 (raw:1600)... +20 (total:1620/30000)
+Page 82 (raw:1620)... +20 (total:1640/30000)
+Page 83 (raw:1640)... 
+  Attempt 1/5 page 83: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 83: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1660/30000)
+Page 84 (raw:1660)... 
+  Attempt 1/5 page 84: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1680/30000)
+Page 85 (raw:1680)... 
+  Attempt 1/5 page 85: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 85: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1700/30000)
+Page 86 (raw:1700)... +20 (total:1720/30000)
+Page 87 (raw:1720)... 
+  Attempt 1/5 page 87: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1740/30000)
+Page 88 (raw:1740)... 
+  Attempt 1/5 page 88: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 88: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1760/30000)
+Page 89 (raw:1760)... 
+  Attempt 1/5 page 89: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1780/30000)
+Page 90 (raw:1780)... 
+  Attempt 1/5 page 90: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1800/30000)
+Page 91 (raw:1800)... +20 (total:1820/30000)
+Page 92 (raw:1820)... +20 (total:1840/30000)
+Page 93 (raw:1840)... +20 (total:1860/30000)
+Page 94 (raw:1860)... +20 (total:1880/30000)
+Page 95 (raw:1880)... 
+  Attempt 1/5 page 95: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 95: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1900/30000)
+Page 96 (raw:1900)... 
+  Attempt 1/5 page 96: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 96: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:1920/30000)
+Page 97 (raw:1920)... +20 (total:1940/30000)
+Page 98 (raw:1940)... +20 (total:1960/30000)
+Page 99 (raw:1960)... +20 (total:1980/30000)
+Page 100 (raw:1980)... +20 (total:2000/30000)
+  >> Checkpoint saved at page 100
+Page 101 (raw:2000)... 
+  Attempt 1/5 page 101: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:2020/30000)
+Page 102 (raw:2020)... +20 (total:2040/30000)
+Page 103 (raw:2040)... 
+  Attempt 1/5 page 103: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:2060/30000)
+Page 104 (raw:2060)... +20 (total:2080/30000)
+Page 105 (raw:2080)... +20 (total:2100/30000)
+Page 106 (raw:2100)... +20 (total:2120/30000)
+Page 107 (raw:2120)... +20 (total:2140/30000)
+Page 108 (raw:2140)... +20 (total:2160/30000)
+Page 109 (raw:2160)... +20 (total:2180/30000)
+Page 110 (raw:2180)... +20 (total:2200/30000)
+Page 111 (raw:2200)... +20 (total:2220/30000)
+Page 112 (raw:2220)... +20 (total:2240/30000)
+Page 113 (raw:2240)... +20 (total:2260/30000)
+Page 114 (raw:2260)... +20 (total:2280/30000)
+Page 115 (raw:2280)... +20 (total:2300/30000)
+Page 116 (raw:2300)... +20 (total:2320/30000)
+Page 117 (raw:2320)... +20 (total:2340/30000)
+Page 118 (raw:2340)... +20 (total:2360/30000)
+Page 119 (raw:2360)... +20 (total:2380/30000)
+Page 120 (raw:2380)... +20 (total:2400/30000)
+Page 121 (raw:2400)... +20 (total:2420/30000)
+Page 122 (raw:2420)... +20 (total:2440/30000)
+Page 123 (raw:2440)... +20 (total:2460/30000)
+Page 124 (raw:2460)... +20 (total:2480/30000)
+Page 125 (raw:2480)... +20 (total:2500/30000)
+Page 126 (raw:2500)... +20 (total:2520/30000)
+Page 127 (raw:2520)... +20 (total:2540/30000)
+Page 128 (raw:2540)... +20 (total:2560/30000)
+Page 129 (raw:2560)... +20 (total:2580/30000)
+Page 130 (raw:2580)... +20 (total:2600/30000)
+Page 131 (raw:2600)... 
+  Attempt 1/5 page 131: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:2620/30000)
+Page 132 (raw:2620)... +20 (total:2640/30000)
+Page 133 (raw:2640)... +20 (total:2660/30000)
+Page 134 (raw:2660)... +20 (total:2680/30000)
+Page 135 (raw:2680)... +20 (total:2700/30000)
+Page 136 (raw:2700)... +20 (total:2720/30000)
+Page 137 (raw:2720)... +20 (total:2740/30000)
+Page 138 (raw:2740)... +20 (total:2760/30000)
+Page 139 (raw:2760)... +20 (total:2780/30000)
+Page 140 (raw:2780)... +20 (total:2800/30000)
+Page 141 (raw:2800)... +20 (total:2820/30000)
+Page 142 (raw:2820)... +20 (total:2840/30000)
+Page 143 (raw:2840)... +20 (total:2860/30000)
+Page 144 (raw:2860)... +20 (total:2880/30000)
+Page 145 (raw:2880)... +20 (total:2900/30000)
+Page 146 (raw:2900)... +20 (total:2920/30000)
+Page 147 (raw:2920)... +20 (total:2940/30000)
+Page 148 (raw:2940)... +20 (total:2960/30000)
+Page 149 (raw:2960)... +20 (total:2980/30000)
+Page 150 (raw:2980)... +20 (total:3000/30000)
+  >> Checkpoint saved at page 150
+Page 151 (raw:3000)... +20 (total:3020/30000)
+Page 152 (raw:3020)... +20 (total:3040/30000)
+Page 153 (raw:3040)... +20 (total:3060/30000)
+Page 154 (raw:3060)... +20 (total:3080/30000)
+Page 155 (raw:3080)... +20 (total:3100/30000)
+Page 156 (raw:3100)... +20 (total:3120/30000)
+Page 157 (raw:3120)... +20 (total:3140/30000)
+Page 158 (raw:3140)... +20 (total:3160/30000)
+Page 159 (raw:3160)... +20 (total:3180/30000)
+Page 160 (raw:3180)... +20 (total:3200/30000)
+Page 161 (raw:3200)... +20 (total:3220/30000)
+Page 162 (raw:3220)... +20 (total:3240/30000)
+Page 163 (raw:3240)... +20 (total:3260/30000)
+Page 164 (raw:3260)... +20 (total:3280/30000)
+Page 165 (raw:3280)... +20 (total:3300/30000)
+Page 166 (raw:3300)... +20 (total:3320/30000)
+Page 167 (raw:3320)... +20 (total:3340/30000)
+Page 168 (raw:3340)... +20 (total:3360/30000)
+Page 169 (raw:3360)... +20 (total:3380/30000)
+Page 170 (raw:3380)... +20 (total:3400/30000)
+Page 171 (raw:3400)... +20 (total:3420/30000)
+Page 172 (raw:3420)... +20 (total:3440/30000)
+Page 173 (raw:3440)... +20 (total:3460/30000)
+Page 174 (raw:3460)... +20 (total:3480/30000)
+Page 175 (raw:3480)... +20 (total:3500/30000)
+Page 176 (raw:3500)... +20 (total:3520/30000)
+Page 177 (raw:3520)... +20 (total:3540/30000)
+Page 178 (raw:3540)... +20 (total:3560/30000)
+Page 179 (raw:3560)... +20 (total:3580/30000)
+Page 180 (raw:3580)... +20 (total:3600/30000)
+Page 181 (raw:3600)... +20 (total:3620/30000)
+Page 182 (raw:3620)... +20 (total:3640/30000)
+Page 183 (raw:3640)... +20 (total:3660/30000)
+Page 184 (raw:3660)... +20 (total:3680/30000)
+Page 185 (raw:3680)... +20 (total:3700/30000)
+Page 186 (raw:3700)... +20 (total:3720/30000)
+Page 187 (raw:3720)... +20 (total:3740/30000)
+Page 188 (raw:3740)... +20 (total:3760/30000)
+Page 189 (raw:3760)... +20 (total:3780/30000)
+Page 190 (raw:3780)... +20 (total:3800/30000)
+Page 191 (raw:3800)... +20 (total:3820/30000)
+Page 192 (raw:3820)... +20 (total:3840/30000)
+Page 193 (raw:3840)... +20 (total:3860/30000)
+Page 194 (raw:3860)... +20 (total:3880/30000)
+Page 195 (raw:3880)... +20 (total:3900/30000)
+Page 196 (raw:3900)... +20 (total:3920/30000)
+Page 197 (raw:3920)... +20 (total:3940/30000)
+Page 198 (raw:3940)... +20 (total:3960/30000)
+Page 199 (raw:3960)... +20 (total:3980/30000)
+Page 200 (raw:3980)... +20 (total:4000/30000)
+  >> Checkpoint saved at page 200
+Page 201 (raw:4000)... 
+  Attempt 1/5 page 201: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 201: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:4020/30000)
+Page 202 (raw:4020)... +20 (total:4040/30000)
+Page 203 (raw:4040)... +20 (total:4060/30000)
+Page 204 (raw:4060)... 
+  Attempt 1/5 page 204: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:4080/30000)
+Page 205 (raw:4080)... +20 (total:4100/30000)
+Page 206 (raw:4100)... +20 (total:4120/30000)
+Page 207 (raw:4120)... +20 (total:4140/30000)
+Page 208 (raw:4140)... +20 (total:4160/30000)
+Page 209 (raw:4160)... +20 (total:4180/30000)
+Page 210 (raw:4180)... +20 (total:4200/30000)
+Page 211 (raw:4200)... +20 (total:4220/30000)
+Page 212 (raw:4220)... +20 (total:4240/30000)
+Page 213 (raw:4240)... +20 (total:4260/30000)
+Page 214 (raw:4260)... +20 (total:4280/30000)
+Page 215 (raw:4280)... +20 (total:4300/30000)
+Page 216 (raw:4300)... +20 (total:4320/30000)
+Page 217 (raw:4320)... +20 (total:4340/30000)
+Page 218 (raw:4340)... +20 (total:4360/30000)
+Page 219 (raw:4360)... 
+  Attempt 1/5 page 219: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:4380/30000)
+Page 220 (raw:4380)... +20 (total:4400/30000)
+Page 221 (raw:4400)... +20 (total:4420/30000)
+Page 222 (raw:4420)... +20 (total:4440/30000)
+Page 223 (raw:4440)... +20 (total:4460/30000)
+Page 224 (raw:4460)... +20 (total:4480/30000)
+Page 225 (raw:4480)... +20 (total:4500/30000)
+Page 226 (raw:4500)... +20 (total:4520/30000)
+Page 227 (raw:4520)... +20 (total:4540/30000)
+Page 228 (raw:4540)... +20 (total:4560/30000)
+Page 229 (raw:4560)... +20 (total:4580/30000)
+Page 230 (raw:4580)... +20 (total:4600/30000)
+Page 231 (raw:4600)... +20 (total:4620/30000)
+Page 232 (raw:4620)... +20 (total:4640/30000)
+Page 233 (raw:4640)... +20 (total:4660/30000)
+Page 234 (raw:4660)... +20 (total:4680/30000)
+Page 235 (raw:4680)... +20 (total:4700/30000)
+Page 236 (raw:4700)... +20 (total:4720/30000)
+Page 237 (raw:4720)... +20 (total:4740/30000)
+Page 238 (raw:4740)... +20 (total:4760/30000)
+Page 239 (raw:4760)... +20 (total:4780/30000)
+Page 240 (raw:4780)... +20 (total:4800/30000)
+Page 241 (raw:4800)... +20 (total:4820/30000)
+Page 242 (raw:4820)... +20 (total:4840/30000)
+Page 243 (raw:4840)... +20 (total:4860/30000)
+Page 244 (raw:4860)... +20 (total:4880/30000)
+Page 245 (raw:4880)... +20 (total:4900/30000)
+Page 246 (raw:4900)... +20 (total:4920/30000)
+Page 247 (raw:4920)... +20 (total:4940/30000)
+Page 248 (raw:4940)... +20 (total:4960/30000)
+Page 249 (raw:4960)... +20 (total:4980/30000)
+Page 250 (raw:4980)... +20 (total:5000/30000)
+  >> Checkpoint saved at page 250
+Page 251 (raw:5000)... +20 (total:5020/30000)
+Page 252 (raw:5020)... +20 (total:5040/30000)
+Page 253 (raw:5040)... +20 (total:5060/30000)
+Page 254 (raw:5060)... +20 (total:5080/30000)
+Page 255 (raw:5080)... +20 (total:5100/30000)
+Page 256 (raw:5100)... +20 (total:5120/30000)
+Page 257 (raw:5120)... +20 (total:5140/30000)
+Page 258 (raw:5140)... +20 (total:5160/30000)
+Page 259 (raw:5160)... +20 (total:5180/30000)
+Page 260 (raw:5180)... +20 (total:5200/30000)
+Page 261 (raw:5200)... +20 (total:5220/30000)
+Page 262 (raw:5220)... +20 (total:5240/30000)
+Page 263 (raw:5240)... +20 (total:5260/30000)
+Page 264 (raw:5260)... +20 (total:5280/30000)
+Page 265 (raw:5280)... +20 (total:5300/30000)
+Page 266 (raw:5300)... +20 (total:5320/30000)
+Page 267 (raw:5320)... +20 (total:5340/30000)
+Page 268 (raw:5340)... +20 (total:5360/30000)
+Page 269 (raw:5360)... +20 (total:5380/30000)
+Page 270 (raw:5380)... +20 (total:5400/30000)
+Page 271 (raw:5400)... +20 (total:5420/30000)
+Page 272 (raw:5420)... 
+  Attempt 1/5 page 272: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:5440/30000)
+Page 273 (raw:5440)... +20 (total:5460/30000)
+Page 274 (raw:5460)... +20 (total:5480/30000)
+Page 275 (raw:5480)... +20 (total:5500/30000)
+Page 276 (raw:5500)... +20 (total:5520/30000)
+Page 277 (raw:5520)... +20 (total:5540/30000)
+Page 278 (raw:5540)... +20 (total:5560/30000)
+Page 279 (raw:5560)... +20 (total:5580/30000)
+Page 280 (raw:5580)... +20 (total:5600/30000)
+Page 281 (raw:5600)... +20 (total:5620/30000)
+Page 282 (raw:5620)... +20 (total:5640/30000)
+Page 283 (raw:5640)... +20 (total:5660/30000)
+Page 284 (raw:5660)... +20 (total:5680/30000)
+Page 285 (raw:5680)... +20 (total:5700/30000)
+Page 286 (raw:5700)... +20 (total:5720/30000)
+Page 287 (raw:5720)... +20 (total:5740/30000)
+Page 288 (raw:5740)... +20 (total:5760/30000)
+Page 289 (raw:5760)... +20 (total:5780/30000)
+Page 290 (raw:5780)... +20 (total:5800/30000)
+Page 291 (raw:5800)... +20 (total:5820/30000)
+Page 292 (raw:5820)... +20 (total:5840/30000)
+Page 293 (raw:5840)... +20 (total:5860/30000)
+Page 294 (raw:5860)... +20 (total:5880/30000)
+Page 295 (raw:5880)... +20 (total:5900/30000)
+Page 296 (raw:5900)... +20 (total:5920/30000)
+Page 297 (raw:5920)... +20 (total:5940/30000)
+Page 298 (raw:5940)... +20 (total:5960/30000)
+Page 299 (raw:5960)... 
+  Attempt 1/5 page 299: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:5980/30000)
+Page 300 (raw:5980)... +20 (total:6000/30000)
+  >> Checkpoint saved at page 300
+Page 301 (raw:6000)... +20 (total:6020/30000)
+Page 302 (raw:6020)... +20 (total:6040/30000)
+Page 303 (raw:6040)... +20 (total:6060/30000)
+Page 304 (raw:6060)... 
+  Attempt 1/5 page 304: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:6080/30000)
+Page 305 (raw:6080)... +20 (total:6100/30000)
+Page 306 (raw:6100)... +20 (total:6120/30000)
+Page 307 (raw:6120)... +20 (total:6140/30000)
+Page 308 (raw:6140)... +20 (total:6160/30000)
+Page 309 (raw:6160)... +20 (total:6180/30000)
+Page 310 (raw:6180)... 
+  Attempt 1/5 page 310: <urlopen error _ssl.c:983: The handshake operation timed out>
+
+  Attempt 2/5 page 310: <urlopen error _ssl.c:983: The handshake operation timed out>
+
+  Attempt 3/5 page 310: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:6200/30000)
+Page 311 (raw:6200)... +20 (total:6220/30000)
+Page 312 (raw:6220)... +20 (total:6240/30000)
+Page 313 (raw:6240)... +20 (total:6260/30000)
+Page 314 (raw:6260)... +20 (total:6280/30000)
+Page 315 (raw:6280)... +20 (total:6300/30000)
+Page 316 (raw:6300)... +20 (total:6320/30000)
+Page 317 (raw:6320)... +20 (total:6340/30000)
+Page 318 (raw:6340)... +20 (total:6360/30000)
+Page 319 (raw:6360)... +20 (total:6380/30000)
+Page 320 (raw:6380)... +20 (total:6400/30000)
+Page 321 (raw:6400)... +20 (total:6420/30000)
+Page 322 (raw:6420)... 
+  Attempt 1/5 page 322: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:6440/30000)
+Page 323 (raw:6440)... +20 (total:6460/30000)
+Page 324 (raw:6460)... +20 (total:6480/30000)
+Page 325 (raw:6480)... +20 (total:6500/30000)
+Page 326 (raw:6500)... +20 (total:6520/30000)
+Page 327 (raw:6520)... +20 (total:6540/30000)
+Page 328 (raw:6540)... +20 (total:6560/30000)
+Page 329 (raw:6560)... +20 (total:6580/30000)
+Page 330 (raw:6580)... +20 (total:6600/30000)
+Page 331 (raw:6600)... +20 (total:6620/30000)
+Page 332 (raw:6620)... +20 (total:6640/30000)
+Page 333 (raw:6640)... +20 (total:6660/30000)
+Page 334 (raw:6660)... 
+  Attempt 1/5 page 334: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:6680/30000)
+Page 335 (raw:6680)... +20 (total:6700/30000)
+Page 336 (raw:6700)... +20 (total:6720/30000)
+Page 337 (raw:6720)... +20 (total:6740/30000)
+Page 338 (raw:6740)... +20 (total:6760/30000)
+Page 339 (raw:6760)... +20 (total:6780/30000)
+Page 340 (raw:6780)... +20 (total:6800/30000)
+Page 341 (raw:6800)... +20 (total:6820/30000)
+Page 342 (raw:6820)... +20 (total:6840/30000)
+Page 343 (raw:6840)... +20 (total:6860/30000)
+Page 344 (raw:6860)... +20 (total:6880/30000)
+Page 345 (raw:6880)... +20 (total:6900/30000)
+Page 346 (raw:6900)... +20 (total:6920/30000)
+Page 347 (raw:6920)... +20 (total:6940/30000)
+Page 348 (raw:6940)... +20 (total:6960/30000)
+Page 349 (raw:6960)... +20 (total:6980/30000)
+Page 350 (raw:6980)... +20 (total:7000/30000)
+  >> Checkpoint saved at page 350
+Page 351 (raw:7000)... +20 (total:7020/30000)
+Page 352 (raw:7020)... +20 (total:7040/30000)
+Page 353 (raw:7040)... +20 (total:7060/30000)
+Page 354 (raw:7060)... +20 (total:7080/30000)
+Page 355 (raw:7080)... +20 (total:7100/30000)
+Page 356 (raw:7100)... +20 (total:7120/30000)
+Page 357 (raw:7120)... +20 (total:7140/30000)
+Page 358 (raw:7140)... +20 (total:7160/30000)
+Page 359 (raw:7160)... +20 (total:7180/30000)
+Page 360 (raw:7180)... +20 (total:7200/30000)
+Page 361 (raw:7200)... +20 (total:7220/30000)
+Page 362 (raw:7220)... +20 (total:7240/30000)
+Page 363 (raw:7240)... +20 (total:7260/30000)
+Page 364 (raw:7260)... +20 (total:7280/30000)
+Page 365 (raw:7280)... +20 (total:7300/30000)
+Page 366 (raw:7300)... +20 (total:7320/30000)
+Page 367 (raw:7320)... +20 (total:7340/30000)
+Page 368 (raw:7340)... +20 (total:7360/30000)
+Page 369 (raw:7360)... +20 (total:7380/30000)
+Page 370 (raw:7380)... +20 (total:7400/30000)
+Page 371 (raw:7400)... +20 (total:7420/30000)
+Page 372 (raw:7420)... +20 (total:7440/30000)
+Page 373 (raw:7440)... +20 (total:7460/30000)
+Page 374 (raw:7460)... +20 (total:7480/30000)
+Page 375 (raw:7480)... +20 (total:7500/30000)
+Page 376 (raw:7500)... +20 (total:7520/30000)
+Page 377 (raw:7520)... +20 (total:7540/30000)
+Page 378 (raw:7540)... +20 (total:7560/30000)
+Page 379 (raw:7560)... +20 (total:7580/30000)
+Page 380 (raw:7580)... +20 (total:7600/30000)
+Page 381 (raw:7600)... 
+  Attempt 1/5 page 381: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:7620/30000)
+Page 382 (raw:7620)... 
+  Attempt 1/5 page 382: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 382: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:7640/30000)
+Page 383 (raw:7640)... +20 (total:7660/30000)
+Page 384 (raw:7660)... +20 (total:7680/30000)
+Page 385 (raw:7680)... +20 (total:7700/30000)
+Page 386 (raw:7700)... +20 (total:7720/30000)
+Page 387 (raw:7720)... +20 (total:7740/30000)
+Page 388 (raw:7740)... +20 (total:7760/30000)
+Page 389 (raw:7760)... +20 (total:7780/30000)
+Page 390 (raw:7780)... +20 (total:7800/30000)
+Page 391 (raw:7800)... +20 (total:7820/30000)
+Page 392 (raw:7820)... +20 (total:7840/30000)
+Page 393 (raw:7840)... +20 (total:7860/30000)
+Page 394 (raw:7860)... +20 (total:7880/30000)
+Page 395 (raw:7880)... +20 (total:7900/30000)
+Page 396 (raw:7900)... +20 (total:7920/30000)
+Page 397 (raw:7920)... +20 (total:7940/30000)
+Page 398 (raw:7940)... +20 (total:7960/30000)
+Page 399 (raw:7960)... +20 (total:7980/30000)
+Page 400 (raw:7980)... +20 (total:8000/30000)
+  >> Checkpoint saved at page 400
+Page 401 (raw:8000)... +20 (total:8020/30000)
+Page 402 (raw:8020)... +20 (total:8040/30000)
+Page 403 (raw:8040)... +20 (total:8060/30000)
+Page 404 (raw:8060)... +20 (total:8080/30000)
+Page 405 (raw:8080)... +20 (total:8100/30000)
+Page 406 (raw:8100)... +20 (total:8120/30000)
+Page 407 (raw:8120)... +20 (total:8140/30000)
+Page 408 (raw:8140)... +20 (total:8160/30000)
+Page 409 (raw:8160)... +20 (total:8180/30000)
+Page 410 (raw:8180)... +20 (total:8200/30000)
+Page 411 (raw:8200)... +20 (total:8220/30000)
+Page 412 (raw:8220)... +20 (total:8240/30000)
+Page 413 (raw:8240)... +20 (total:8260/30000)
+Page 414 (raw:8260)... +20 (total:8280/30000)
+Page 415 (raw:8280)... +20 (total:8300/30000)
+Page 416 (raw:8300)... +20 (total:8320/30000)
+Page 417 (raw:8320)... +20 (total:8340/30000)
+Page 418 (raw:8340)... +20 (total:8360/30000)
+Page 419 (raw:8360)... +20 (total:8380/30000)
+Page 420 (raw:8380)... +20 (total:8400/30000)
+Page 421 (raw:8400)... +20 (total:8420/30000)
+Page 422 (raw:8420)... +20 (total:8440/30000)
+Page 423 (raw:8440)... +20 (total:8460/30000)
+Page 424 (raw:8460)... +20 (total:8480/30000)
+Page 425 (raw:8480)... +20 (total:8500/30000)
+Page 426 (raw:8500)... +20 (total:8520/30000)
+Page 427 (raw:8520)... +20 (total:8540/30000)
+Page 428 (raw:8540)... +20 (total:8560/30000)
+Page 429 (raw:8560)... +20 (total:8580/30000)
+Page 430 (raw:8580)... +20 (total:8600/30000)
+Page 431 (raw:8600)... +20 (total:8620/30000)
+Page 432 (raw:8620)... 
+  Attempt 1/5 page 432: <urlopen error _ssl.c:983: The handshake operation timed out>
+
+  Attempt 2/5 page 432: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:8640/30000)
+Page 433 (raw:8640)... +20 (total:8660/30000)
+Page 434 (raw:8660)... +20 (total:8680/30000)
+Page 435 (raw:8680)... +20 (total:8700/30000)
+Page 436 (raw:8700)... +20 (total:8720/30000)
+Page 437 (raw:8720)... +20 (total:8740/30000)
+Page 438 (raw:8740)... +20 (total:8760/30000)
+Page 439 (raw:8760)... +20 (total:8780/30000)
+Page 440 (raw:8780)... +20 (total:8800/30000)
+Page 441 (raw:8800)... +20 (total:8820/30000)
+Page 442 (raw:8820)... +20 (total:8840/30000)
+Page 443 (raw:8840)... +20 (total:8860/30000)
+Page 444 (raw:8860)... +20 (total:8880/30000)
+Page 445 (raw:8880)... +20 (total:8900/30000)
+Page 446 (raw:8900)... +20 (total:8920/30000)
+Page 447 (raw:8920)... +20 (total:8940/30000)
+Page 448 (raw:8940)... +20 (total:8960/30000)
+Page 449 (raw:8960)... +20 (total:8980/30000)
+Page 450 (raw:8980)... +20 (total:9000/30000)
+  >> Checkpoint saved at page 450
+Page 451 (raw:9000)... +20 (total:9020/30000)
+Page 452 (raw:9020)... +20 (total:9040/30000)
+Page 453 (raw:9040)... +20 (total:9060/30000)
+Page 454 (raw:9060)... +20 (total:9080/30000)
+Page 455 (raw:9080)... +20 (total:9100/30000)
+Page 456 (raw:9100)... +20 (total:9120/30000)
+Page 457 (raw:9120)... +20 (total:9140/30000)
+Page 458 (raw:9140)... +20 (total:9160/30000)
+Page 459 (raw:9160)... +20 (total:9180/30000)
+Page 460 (raw:9180)... +20 (total:9200/30000)
+Page 461 (raw:9200)... +20 (total:9220/30000)
+Page 462 (raw:9220)... +20 (total:9240/30000)
+Page 463 (raw:9240)... +20 (total:9260/30000)
+Page 464 (raw:9260)... +20 (total:9280/30000)
+Page 465 (raw:9280)... +20 (total:9300/30000)
+Page 466 (raw:9300)... +20 (total:9320/30000)
+Page 467 (raw:9320)... +20 (total:9340/30000)
+Page 468 (raw:9340)... +20 (total:9360/30000)
+Page 469 (raw:9360)... +20 (total:9380/30000)
+Page 470 (raw:9380)... +20 (total:9400/30000)
+Page 471 (raw:9400)... +20 (total:9420/30000)
+Page 472 (raw:9420)... +20 (total:9440/30000)
+Page 473 (raw:9440)... 
+  Attempt 1/5 page 473: Remote end closed connection without response
+
+  Attempt 2/5 page 473: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 3/5 page 473: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 4/5 page 473: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 5/5 page 473: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+Error after page 473: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+Saving 9440 items (checkpoint)...
+
+=== [临时] 44 个武器箱/胶囊（原始 9440 条）===
+  2023年巴黎锦标赛挑战组印花胶囊 | ¥0.0 | Steam:$0.84 | 在售:25339
+  创世终端机密封版 | ¥0.01 | Steam:$2.21 | 在售:16832
+  2025年布达佩斯锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$1.88 | 在售:31632
+  2025年奥斯汀锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$2.02 | 在售:32084
+  2023年巴黎锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$1.1 | 在售:42481
+  2023年巴黎锦标赛竞争组亲笔签名胶囊 | ¥0.01 | Steam:$0.91 | 在售:10370
+  2025年布达佩斯锦标赛竞争组亲笔签名胶囊 | ¥0.01 | Steam:$1.88 | 在售:6956
+  千瓦武器箱 | ¥0.02 | Steam:$2.79 | 在售:64903
+  2024年哥本哈根锦标赛挑战组亲笔签名胶囊 | ¥0.02 | Steam:$2.99 | 在售:1123
+  2022年里约热内卢锦标赛传奇组亲笔签名胶囊 | ¥0.02 | Steam:$2.4 | 在售:3657
+  裂空武器箱 | ¥0.04 | Steam:$6.3 | 在售:34048
+  蛇噬武器箱 | ¥0.04 | Steam:$6.76 | 在售:23230
+  2024年哥本哈根锦标赛挑战组印花胶囊 | ¥0.04 | Steam:$5.33 | 在售:4517
+  命悬一线武器箱 | ¥0.05 | Steam:$7.54 | 在售:22641
+  段位印花胶囊 | ¥0.05 | Steam:$7.28 | 在售:381
+  战锤40K异形印花胶囊 | ¥0.05 | Steam:$6.96 | 在售:111
+  猛兽胶囊 | ¥0.05 | Steam:$7.02 | 在售:337
+  《半衰期：爱莉克斯》印花胶囊 | ¥0.05 | Steam:$7.28 | 在售:101
+  2018年社区印花胶囊 | ¥0.05 | Steam:$6.89 | 在售:148
+  战地风云 2042 印花胶囊 | ¥0.05 | Steam:$7.15 | 在售:213
+  ... 还有 24 个
+
+已保存到 /mnt/c/Users/aki/case_wardrobe/backend/cases_cache.json
+Page 473 (raw:9440)... +20 (total:9460/30000)
+Page 474 (raw:9460)... +20 (total:9480/30000)
+Page 475 (raw:9480)... +20 (total:9500/30000)
+Page 476 (raw:9500)... 
+  Attempt 1/5 page 476: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 476: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:9520/30000)
+Page 477 (raw:9520)... +20 (total:9540/30000)
+Page 478 (raw:9540)... +20 (total:9560/30000)
+Page 479 (raw:9560)... +20 (total:9580/30000)
+Page 480 (raw:9580)... +20 (total:9600/30000)
+Page 481 (raw:9600)... +20 (total:9620/30000)
+Page 482 (raw:9620)... +20 (total:9640/30000)
+Page 483 (raw:9640)... +20 (total:9660/30000)
+Page 484 (raw:9660)... +20 (total:9680/30000)
+Page 485 (raw:9680)... +20 (total:9700/30000)
+Page 486 (raw:9700)... 
+  Attempt 1/5 page 486: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:9720/30000)
+Page 487 (raw:9720)... +20 (total:9740/30000)
+Page 488 (raw:9740)... +20 (total:9760/30000)
+Page 489 (raw:9760)... +20 (total:9780/30000)
+Page 490 (raw:9780)... +20 (total:9800/30000)
+Page 491 (raw:9800)... +20 (total:9820/30000)
+Page 492 (raw:9820)... +20 (total:9840/30000)
+Page 493 (raw:9840)... 
+  Attempt 1/5 page 493: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:9860/30000)
+Page 494 (raw:9860)... +20 (total:9880/30000)
+Page 495 (raw:9880)... +20 (total:9900/30000)
+Page 496 (raw:9900)... +20 (total:9920/30000)
+Page 497 (raw:9920)... +20 (total:9940/30000)
+Page 498 (raw:9940)... +20 (total:9960/30000)
+Page 499 (raw:9960)... +20 (total:9980/30000)
+Page 500 (raw:9980)... +20 (total:10000/30000)
+  >> Checkpoint saved at page 500
+Page 501 (raw:10000)... +20 (total:10020/30000)
+Page 502 (raw:10020)... +20 (total:10040/30000)
+Page 503 (raw:10040)... +20 (total:10060/30000)
+Page 504 (raw:10060)... +20 (total:10080/30000)
+Page 505 (raw:10080)... +20 (total:10100/30000)
+Page 506 (raw:10100)... +20 (total:10120/30000)
+Page 507 (raw:10120)... +20 (total:10140/30000)
+Page 508 (raw:10140)... +20 (total:10160/30000)
+Page 509 (raw:10160)... +20 (total:10180/30000)
+Page 510 (raw:10180)... +20 (total:10200/30000)
+Page 511 (raw:10200)... +20 (total:10220/30000)
+Page 512 (raw:10220)... +20 (total:10240/30000)
+Page 513 (raw:10240)... +20 (total:10260/30000)
+Page 514 (raw:10260)... +20 (total:10280/30000)
+Page 515 (raw:10280)... +20 (total:10300/30000)
+Page 516 (raw:10300)... +20 (total:10320/30000)
+Page 517 (raw:10320)... +20 (total:10340/30000)
+Page 518 (raw:10340)... +20 (total:10360/30000)
+Page 519 (raw:10360)... +20 (total:10380/30000)
+Page 520 (raw:10380)... +20 (total:10400/30000)
+Page 521 (raw:10400)... +20 (total:10420/30000)
+Page 522 (raw:10420)... +20 (total:10440/30000)
+Page 523 (raw:10440)... +20 (total:10460/30000)
+Page 524 (raw:10460)... 
+  Attempt 1/5 page 524: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:10480/30000)
+Page 525 (raw:10480)... +20 (total:10500/30000)
+Page 526 (raw:10500)... +20 (total:10520/30000)
+Page 527 (raw:10520)... +20 (total:10540/30000)
+Page 528 (raw:10540)... +20 (total:10560/30000)
+Page 529 (raw:10560)... +20 (total:10580/30000)
+Page 530 (raw:10580)... +20 (total:10600/30000)
+Page 531 (raw:10600)... +20 (total:10620/30000)
+Page 532 (raw:10620)... +20 (total:10640/30000)
+Page 533 (raw:10640)... +20 (total:10660/30000)
+Page 534 (raw:10660)... +20 (total:10680/30000)
+Page 535 (raw:10680)... +20 (total:10700/30000)
+Page 536 (raw:10700)... +20 (total:10720/30000)
+Page 537 (raw:10720)... +20 (total:10740/30000)
+Page 538 (raw:10740)... +20 (total:10760/30000)
+Page 539 (raw:10760)... +20 (total:10780/30000)
+Page 540 (raw:10780)... +20 (total:10800/30000)
+Page 541 (raw:10800)... +20 (total:10820/30000)
+Page 542 (raw:10820)... +20 (total:10840/30000)
+Page 543 (raw:10840)... +20 (total:10860/30000)
+Page 544 (raw:10860)... +20 (total:10880/30000)
+Page 545 (raw:10880)... 
+  Attempt 1/5 page 545: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:10900/30000)
+Page 546 (raw:10900)... +20 (total:10920/30000)
+Page 547 (raw:10920)... +20 (total:10940/30000)
+Page 548 (raw:10940)... +20 (total:10960/30000)
+Page 549 (raw:10960)... +20 (total:10980/30000)
+Page 550 (raw:10980)... +20 (total:11000/30000)
+  >> Checkpoint saved at page 550
+Page 551 (raw:11000)... +20 (total:11020/30000)
+Page 552 (raw:11020)... +20 (total:11040/30000)
+Page 553 (raw:11040)... +20 (total:11060/30000)
+Page 554 (raw:11060)... +20 (total:11080/30000)
+Page 555 (raw:11080)... +20 (total:11100/30000)
+Page 556 (raw:11100)... +20 (total:11120/30000)
+Page 557 (raw:11120)... +20 (total:11140/30000)
+Page 558 (raw:11140)... 
+  Attempt 1/5 page 558: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:11160/30000)
+Page 559 (raw:11160)... +20 (total:11180/30000)
+Page 560 (raw:11180)... +20 (total:11200/30000)
+Page 561 (raw:11200)... +20 (total:11220/30000)
+Page 562 (raw:11220)... +20 (total:11240/30000)
+Page 563 (raw:11240)... +20 (total:11260/30000)
+Page 564 (raw:11260)... +20 (total:11280/30000)
+Page 565 (raw:11280)... +20 (total:11300/30000)
+Page 566 (raw:11300)... 
+  Attempt 1/5 page 566: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:11320/30000)
+Page 567 (raw:11320)... +20 (total:11340/30000)
+Page 568 (raw:11340)... +20 (total:11360/30000)
+Page 569 (raw:11360)... +20 (total:11380/30000)
+Page 570 (raw:11380)... +20 (total:11400/30000)
+Page 571 (raw:11400)... +20 (total:11420/30000)
+Page 572 (raw:11420)... +20 (total:11440/30000)
+Page 573 (raw:11440)... +20 (total:11460/30000)
+Page 574 (raw:11460)... +20 (total:11480/30000)
+Page 575 (raw:11480)... +20 (total:11500/30000)
+Page 576 (raw:11500)... +20 (total:11520/30000)
+Page 577 (raw:11520)... +20 (total:11540/30000)
+Page 578 (raw:11540)... +20 (total:11560/30000)
+Page 579 (raw:11560)... +20 (total:11580/30000)
+Page 580 (raw:11580)... +20 (total:11600/30000)
+Page 581 (raw:11600)... +20 (total:11620/30000)
+Page 582 (raw:11620)... +20 (total:11640/30000)
+Page 583 (raw:11640)... +20 (total:11660/30000)
+Page 584 (raw:11660)... +20 (total:11680/30000)
+Page 585 (raw:11680)... +20 (total:11700/30000)
+Page 586 (raw:11700)... +20 (total:11720/30000)
+Page 587 (raw:11720)... +20 (total:11740/30000)
+Page 588 (raw:11740)... +20 (total:11760/30000)
+Page 589 (raw:11760)... +20 (total:11780/30000)
+Page 590 (raw:11780)... +20 (total:11800/30000)
+Page 591 (raw:11800)... +20 (total:11820/30000)
+Page 592 (raw:11820)... +20 (total:11840/30000)
+Page 593 (raw:11840)... +20 (total:11860/30000)
+Page 594 (raw:11860)... +20 (total:11880/30000)
+Page 595 (raw:11880)... +20 (total:11900/30000)
+Page 596 (raw:11900)... 
+  Attempt 1/5 page 596: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:11920/30000)
+Page 597 (raw:11920)... 
+  Attempt 1/5 page 597: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:11940/30000)
+Page 598 (raw:11940)... +20 (total:11960/30000)
+Page 599 (raw:11960)... +20 (total:11980/30000)
+Page 600 (raw:11980)... +20 (total:12000/30000)
+  >> Checkpoint saved at page 600
+Page 601 (raw:12000)... +20 (total:12020/30000)
+Page 602 (raw:12020)... +20 (total:12040/30000)
+Page 603 (raw:12040)... +20 (total:12060/30000)
+Page 604 (raw:12060)... +20 (total:12080/30000)
+Page 605 (raw:12080)... +20 (total:12100/30000)
+Page 606 (raw:12100)... +20 (total:12120/30000)
+Page 607 (raw:12120)... 
+  Attempt 1/5 page 607: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:12140/30000)
+Page 608 (raw:12140)... +20 (total:12160/30000)
+Page 609 (raw:12160)... +20 (total:12180/30000)
+Page 610 (raw:12180)... 
+  Attempt 1/5 page 610: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:12200/30000)
+Page 611 (raw:12200)... 
+  Attempt 1/5 page 611: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:12220/30000)
+Page 612 (raw:12220)... +20 (total:12240/30000)
+Page 613 (raw:12240)... 
+  Attempt 1/5 page 613: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 613: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:12260/30000)
+Page 614 (raw:12260)... +20 (total:12280/30000)
+Page 615 (raw:12280)... +20 (total:12300/30000)
+Page 616 (raw:12300)... +20 (total:12320/30000)
+Page 617 (raw:12320)... +20 (total:12340/30000)
+Page 618 (raw:12340)... +20 (total:12360/30000)
+Page 619 (raw:12360)... 
+  Attempt 1/5 page 619: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:12380/30000)
+Page 620 (raw:12380)... +20 (total:12400/30000)
+Page 621 (raw:12400)... +20 (total:12420/30000)
+Page 622 (raw:12420)... +20 (total:12440/30000)
+Page 623 (raw:12440)... +20 (total:12460/30000)
+Page 624 (raw:12460)... +20 (total:12480/30000)
+Page 625 (raw:12480)... +20 (total:12500/30000)
+Page 626 (raw:12500)... +20 (total:12520/30000)
+Page 627 (raw:12520)... +20 (total:12540/30000)
+Page 628 (raw:12540)... +20 (total:12560/30000)
+Page 629 (raw:12560)... +20 (total:12580/30000)
+Page 630 (raw:12580)... +20 (total:12600/30000)
+Page 631 (raw:12600)... +20 (total:12620/30000)
+Page 632 (raw:12620)... +20 (total:12640/30000)
+Page 633 (raw:12640)... +20 (total:12660/30000)
+Page 634 (raw:12660)... +20 (total:12680/30000)
+Page 635 (raw:12680)... +20 (total:12700/30000)
+Page 636 (raw:12700)... +20 (total:12720/30000)
+Page 637 (raw:12720)... +20 (total:12740/30000)
+Page 638 (raw:12740)... +20 (total:12760/30000)
+Page 639 (raw:12760)... +20 (total:12780/30000)
+Page 640 (raw:12780)... +20 (total:12800/30000)
+Page 641 (raw:12800)... +20 (total:12820/30000)
+Page 642 (raw:12820)... +20 (total:12840/30000)
+Page 643 (raw:12840)... +20 (total:12860/30000)
+Page 644 (raw:12860)... +20 (total:12880/30000)
+Page 645 (raw:12880)... +20 (total:12900/30000)
+Page 646 (raw:12900)... +20 (total:12920/30000)
+Page 647 (raw:12920)... +20 (total:12940/30000)
+Page 648 (raw:12940)... +20 (total:12960/30000)
+Page 649 (raw:12960)... +20 (total:12980/30000)
+Page 650 (raw:12980)... +20 (total:13000/30000)
+  >> Checkpoint saved at page 650
+Page 651 (raw:13000)... +20 (total:13020/30000)
+Page 652 (raw:13020)... +20 (total:13040/30000)
+Page 653 (raw:13040)... +20 (total:13060/30000)
+Page 654 (raw:13060)... +20 (total:13080/30000)
+Page 655 (raw:13080)... +20 (total:13100/30000)
+Page 656 (raw:13100)... +20 (total:13120/30000)
+Page 657 (raw:13120)... +20 (total:13140/30000)
+Page 658 (raw:13140)... +20 (total:13160/30000)
+Page 659 (raw:13160)... +20 (total:13180/30000)
+Page 660 (raw:13180)... +20 (total:13200/30000)
+Page 661 (raw:13200)... 
+  Attempt 1/5 page 661: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:13220/30000)
+Page 662 (raw:13220)... +20 (total:13240/30000)
+Page 663 (raw:13240)... +20 (total:13260/30000)
+Page 664 (raw:13260)... +20 (total:13280/30000)
+Page 665 (raw:13280)... +20 (total:13300/30000)
+Page 666 (raw:13300)... +20 (total:13320/30000)
+Page 667 (raw:13320)... +20 (total:13340/30000)
+Page 668 (raw:13340)... +20 (total:13360/30000)
+Page 669 (raw:13360)... +20 (total:13380/30000)
+Page 670 (raw:13380)... +20 (total:13400/30000)
+Page 671 (raw:13400)... +20 (total:13420/30000)
+Page 672 (raw:13420)... +20 (total:13440/30000)
+Page 673 (raw:13440)... +20 (total:13460/30000)
+Page 674 (raw:13460)... +20 (total:13480/30000)
+Page 675 (raw:13480)... +20 (total:13500/30000)
+Page 676 (raw:13500)... +20 (total:13520/30000)
+Page 677 (raw:13520)... +20 (total:13540/30000)
+Page 678 (raw:13540)... +20 (total:13560/30000)
+Page 679 (raw:13560)... +20 (total:13580/30000)
+Page 680 (raw:13580)... +20 (total:13600/30000)
+Page 681 (raw:13600)... +20 (total:13620/30000)
+Page 682 (raw:13620)... 
+  Attempt 1/5 page 682: <urlopen error _ssl.c:983: The handshake operation timed out>
++20 (total:13640/30000)
+Page 683 (raw:13640)... 
+  Attempt 1/5 page 683: The read operation timed out
++20 (total:13660/30000)
+Page 684 (raw:13660)... +20 (total:13680/30000)
+Page 685 (raw:13680)... +20 (total:13700/30000)
+Page 686 (raw:13700)... +20 (total:13720/30000)
+Page 687 (raw:13720)... +20 (total:13740/30000)
+Page 688 (raw:13740)... +20 (total:13760/30000)
+Page 689 (raw:13760)... +20 (total:13780/30000)
+Page 690 (raw:13780)... +20 (total:13800/30000)
+Page 691 (raw:13800)... +20 (total:13820/30000)
+Page 692 (raw:13820)... +20 (total:13840/30000)
+Page 693 (raw:13840)... +20 (total:13860/30000)
+Page 694 (raw:13860)... +20 (total:13880/30000)
+Page 695 (raw:13880)... +20 (total:13900/30000)
+Page 696 (raw:13900)... +20 (total:13920/30000)
+Page 697 (raw:13920)... +20 (total:13940/30000)
+Page 698 (raw:13940)... +20 (total:13960/30000)
+Page 699 (raw:13960)... +20 (total:13980/30000)
+Page 700 (raw:13980)... +20 (total:14000/30000)
+  >> Checkpoint saved at page 700
+Page 701 (raw:14000)... +20 (total:14020/30000)
+Page 702 (raw:14020)... +20 (total:14040/30000)
+Page 703 (raw:14040)... +20 (total:14060/30000)
+Page 704 (raw:14060)... +20 (total:14080/30000)
+Page 705 (raw:14080)... +20 (total:14100/30000)
+Page 706 (raw:14100)... +20 (total:14120/30000)
+Page 707 (raw:14120)... +20 (total:14140/30000)
+Page 708 (raw:14140)... +20 (total:14160/30000)
+Page 709 (raw:14160)... +20 (total:14180/30000)
+Page 710 (raw:14180)... +20 (total:14200/30000)
+Page 711 (raw:14200)... +20 (total:14220/30000)
+Page 712 (raw:14220)... +20 (total:14240/30000)
+Page 713 (raw:14240)... +20 (total:14260/30000)
+Page 714 (raw:14260)... +20 (total:14280/30000)
+Page 715 (raw:14280)... +20 (total:14300/30000)
+Page 716 (raw:14300)... +20 (total:14320/30000)
+Page 717 (raw:14320)... +20 (total:14340/30000)
+Page 718 (raw:14340)... +20 (total:14360/30000)
+Page 719 (raw:14360)... +20 (total:14380/30000)
+Page 720 (raw:14380)... +20 (total:14400/30000)
+Page 721 (raw:14400)... +20 (total:14420/30000)
+Page 722 (raw:14420)... +20 (total:14440/30000)
+Page 723 (raw:14440)... +20 (total:14460/30000)
+Page 724 (raw:14460)... +20 (total:14480/30000)
+Page 725 (raw:14480)... +20 (total:14500/30000)
+Page 726 (raw:14500)... +20 (total:14520/30000)
+Page 727 (raw:14520)... +20 (total:14540/30000)
+Page 728 (raw:14540)... +20 (total:14560/30000)
+Page 729 (raw:14560)... +20 (total:14580/30000)
+Page 730 (raw:14580)... +20 (total:14600/30000)
+Page 731 (raw:14600)... +20 (total:14620/30000)
+Page 732 (raw:14620)... +20 (total:14640/30000)
+Page 733 (raw:14640)... +20 (total:14660/30000)
+Page 734 (raw:14660)... +20 (total:14680/30000)
+Page 735 (raw:14680)... +20 (total:14700/30000)
+Page 736 (raw:14700)... +20 (total:14720/30000)
+Page 737 (raw:14720)... +20 (total:14740/30000)
+Page 738 (raw:14740)... +20 (total:14760/30000)
+Page 739 (raw:14760)... +20 (total:14780/30000)
+Page 740 (raw:14780)... +20 (total:14800/30000)
+Page 741 (raw:14800)... +20 (total:14820/30000)
+Page 742 (raw:14820)... +20 (total:14840/30000)
+Page 743 (raw:14840)... +20 (total:14860/30000)
+Page 744 (raw:14860)... +20 (total:14880/30000)
+Page 745 (raw:14880)... +20 (total:14900/30000)
+Page 746 (raw:14900)... +20 (total:14920/30000)
+Page 747 (raw:14920)... +20 (total:14940/30000)
+Page 748 (raw:14940)... +20 (total:14960/30000)
+Page 749 (raw:14960)... +20 (total:14980/30000)
+Page 750 (raw:14980)... +20 (total:15000/30000)
+  >> Checkpoint saved at page 750
+Page 751 (raw:15000)... +20 (total:15020/30000)
+Page 752 (raw:15020)... +20 (total:15040/30000)
+Page 753 (raw:15040)... +20 (total:15060/30000)
+Page 754 (raw:15060)... +20 (total:15080/30000)
+Page 755 (raw:15080)... +20 (total:15100/30000)
+Page 756 (raw:15100)... +20 (total:15120/30000)
+Page 757 (raw:15120)... +20 (total:15140/30000)
+Page 758 (raw:15140)... +20 (total:15160/30000)
+Page 759 (raw:15160)... +20 (total:15180/30000)
+Page 760 (raw:15180)... +20 (total:15200/30000)
+Page 761 (raw:15200)... +20 (total:15220/30000)
+Page 762 (raw:15220)... +20 (total:15240/30000)
+Page 763 (raw:15240)... +20 (total:15260/30000)
+Page 764 (raw:15260)... +20 (total:15280/30000)
+Page 765 (raw:15280)... +20 (total:15300/30000)
+Page 766 (raw:15300)... +20 (total:15320/30000)
+Page 767 (raw:15320)... +20 (total:15340/30000)
+Page 768 (raw:15340)... +20 (total:15360/30000)
+Page 769 (raw:15360)... +20 (total:15380/30000)
+Page 770 (raw:15380)... +20 (total:15400/30000)
+Page 771 (raw:15400)... +20 (total:15420/30000)
+Page 772 (raw:15420)... +20 (total:15440/30000)
+Page 773 (raw:15440)... +20 (total:15460/30000)
+Page 774 (raw:15460)... +20 (total:15480/30000)
+Page 775 (raw:15480)... +20 (total:15500/30000)
+Page 776 (raw:15500)... 
+  Attempt 1/5 page 776: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:15520/30000)
+Page 777 (raw:15520)... 
+  Attempt 1/5 page 777: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 777: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 3/5 page 777: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 4/5 page 777: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:15540/30000)
+Page 778 (raw:15540)... +20 (total:15560/30000)
+Page 779 (raw:15560)... 
+  Attempt 1/5 page 779: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 779: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 3/5 page 779: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:15580/30000)
+Page 780 (raw:15580)... +20 (total:15600/30000)
+Page 781 (raw:15600)... +20 (total:15620/30000)
+Page 782 (raw:15620)... +20 (total:15640/30000)
+Page 783 (raw:15640)... +20 (total:15660/30000)
+Page 784 (raw:15660)... +20 (total:15680/30000)
+Page 785 (raw:15680)... +20 (total:15700/30000)
+Page 786 (raw:15700)... +20 (total:15720/30000)
+Page 787 (raw:15720)... +20 (total:15740/30000)
+Page 788 (raw:15740)... +20 (total:15760/30000)
+Page 789 (raw:15760)... 
+  Attempt 1/5 page 789: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:15780/30000)
+Page 790 (raw:15780)... +20 (total:15800/30000)
+Page 791 (raw:15800)... 
+  Attempt 1/5 page 791: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
++20 (total:15820/30000)
+Page 792 (raw:15820)... +20 (total:15840/30000)
+Page 793 (raw:15840)... +20 (total:15860/30000)
+Page 794 (raw:15860)... +20 (total:15880/30000)
+Page 795 (raw:15880)... +20 (total:15900/30000)
+Page 796 (raw:15900)... +20 (total:15920/30000)
+Page 797 (raw:15920)... +20 (total:15940/30000)
+Page 798 (raw:15940)... +20 (total:15960/30000)
+Page 799 (raw:15960)... +20 (total:15980/30000)
+Page 800 (raw:15980)... +20 (total:16000/30000)
+  >> Checkpoint saved at page 800
+Page 801 (raw:16000)... +20 (total:16020/30000)
+Page 802 (raw:16020)... +20 (total:16040/30000)
+Page 803 (raw:16040)... +20 (total:16060/30000)
+Page 804 (raw:16060)... +20 (total:16080/30000)
+Page 805 (raw:16080)... +20 (total:16100/30000)
+Page 806 (raw:16100)... +20 (total:16120/30000)
+Page 807 (raw:16120)... +20 (total:16140/30000)
+Page 808 (raw:16140)... +20 (total:16160/30000)
+Page 809 (raw:16160)... +20 (total:16180/30000)
+Page 810 (raw:16180)... +20 (total:16200/30000)
+Page 811 (raw:16200)... +20 (total:16220/30000)
+Page 812 (raw:16220)... +20 (total:16240/30000)
+Page 813 (raw:16240)... +20 (total:16260/30000)
+Page 814 (raw:16260)... +20 (total:16280/30000)
+Page 815 (raw:16280)... +20 (total:16300/30000)
+Page 816 (raw:16300)... +20 (total:16320/30000)
+Page 817 (raw:16320)... +20 (total:16340/30000)
+Page 818 (raw:16340)... +20 (total:16360/30000)
+Page 819 (raw:16360)... +20 (total:16380/30000)
+Page 820 (raw:16380)... +20 (total:16400/30000)
+Page 821 (raw:16400)... +20 (total:16420/30000)
+Page 822 (raw:16420)... +20 (total:16440/30000)
+Page 823 (raw:16440)... +20 (total:16460/30000)
+Page 824 (raw:16460)... +20 (total:16480/30000)
+Page 825 (raw:16480)... +20 (total:16500/30000)
+Page 826 (raw:16500)... +20 (total:16520/30000)
+Page 827 (raw:16520)... +20 (total:16540/30000)
+Page 828 (raw:16540)... +20 (total:16560/30000)
+Page 829 (raw:16560)... +20 (total:16580/30000)
+Page 830 (raw:16580)... +20 (total:16600/30000)
+Page 831 (raw:16600)... +20 (total:16620/30000)
+Page 832 (raw:16620)... +20 (total:16640/30000)
+Page 833 (raw:16640)... +20 (total:16660/30000)
+Page 834 (raw:16660)... +20 (total:16680/30000)
+Page 835 (raw:16680)... +20 (total:16700/30000)
+Page 836 (raw:16700)... +20 (total:16720/30000)
+Page 837 (raw:16720)... +20 (total:16740/30000)
+Page 838 (raw:16740)... +20 (total:16760/30000)
+Page 839 (raw:16760)... +20 (total:16780/30000)
+Page 840 (raw:16780)... +20 (total:16800/30000)
+Page 841 (raw:16800)... +20 (total:16820/30000)
+Page 842 (raw:16820)... +20 (total:16840/30000)
+Page 843 (raw:16840)... 
+  Attempt 1/5 page 843: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 2/5 page 843: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 3/5 page 843: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 4/5 page 843: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+  Attempt 5/5 page 843: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+
+Error after page 843: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+Saving 16840 items (checkpoint)...
+
+=== [临时] 92 个武器箱/胶囊（原始 16840 条）===
+  2023年巴黎锦标赛挑战组印花胶囊 | ¥0.0 | Steam:$0.84 | 在售:25339
+  创世终端机密封版 | ¥0.01 | Steam:$2.21 | 在售:16832
+  2025年布达佩斯锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$1.88 | 在售:31632
+  2025年奥斯汀锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$2.02 | 在售:32084
+  2023年巴黎锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$1.1 | 在售:42481
+  2023年巴黎锦标赛竞争组亲笔签名胶囊 | ¥0.01 | Steam:$0.91 | 在售:10370
+  2025年布达佩斯锦标赛竞争组亲笔签名胶囊 | ¥0.01 | Steam:$1.88 | 在售:6956
+  2023年巴黎锦标赛冠军亲笔签名胶囊 | ¥0.01 | Steam:$1.82 | 在售:4666
+  2025年布达佩斯锦标赛传奇组亲笔签名胶囊 | ¥0.01 | Steam:$2.27 | 在售:16427
+  2020 RMR 传奇组战队胶囊 | ¥0.01 | Steam:$2.02 | 在售:5458
+  2024年上海锦标赛传奇组亲笔签名胶囊 | ¥0.01 | Steam:$2.02 | 在售:12628
+  2022年里约热内卢锦标赛传奇组印花胶囊 | ¥0.01 | Steam:$2.08 | 在售:6323
+  2023年巴黎锦标赛挑战组亲笔签名胶囊 | ¥0.01 | Steam:$0.97 | 在售:11923
+  2025年布达佩斯锦标赛冠军亲笔签名胶囊 | ¥0.01 | Steam:$1.88 | 在售:3126
+  千瓦武器箱 | ¥0.02 | Steam:$2.79 | 在售:64903
+  2024年哥本哈根锦标赛挑战组亲笔签名胶囊 | ¥0.02 | Steam:$2.99 | 在售:1123
+  2022年里约热内卢锦标赛传奇组亲笔签名胶囊 | ¥0.02 | Steam:$2.4 | 在售:3657
+  2022年里约热内卢锦标赛挑战组亲笔签名胶囊 | ¥0.02 | Steam:$2.79 | 在售:2012
+  2024年上海锦标赛冠军亲笔签名胶囊 | ¥0.02 | Steam:$3.25 | 在售:7866
+  2024年哥本哈根锦标赛传奇组亲笔签名胶囊 | ¥0.02 | Steam:$3.31 | 在售:2157
+  ... 还有 72 个
+
+已保存到 /mnt/c/Users/aki/case_wardrobe/backend/cases_cache.json

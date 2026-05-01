@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "- Python 3.9+ - Playwright (`pip install playwright && playwright install chromium`) - requests - Flask (轻量 API 服务)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "https-proxy-agent": "^9.0.0",
+    "playwright": "^1.59.1"
+  }
+}
