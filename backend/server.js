@@ -58,7 +58,14 @@ app.get('/api/health', (req, res) => {
 app.get('/api/cases', (req, res) => {
   const { sort, min_price, max_price, type } = req.query;
   
-  let results = [...casesCache];
+  let results = [...casesCache].map(c => {
+    // 折扣比 = 优优价 / (Steam价 × 0.85)，<1.0 即有利润空间
+    let discountRatio = null;
+    if (c.steam_price != null && c.steam_price > 0) {
+      discountRatio = Math.round((c.youpin_price / (c.steam_price * 0.85)) * 1000) / 1000;
+    }
+    return { ...c, discount_ratio: discountRatio };
+  });
   
   // Filter by type
   if (type) {
@@ -84,6 +91,14 @@ app.get('/api/cases', (req, res) => {
     results.sort((a, b) => a.name.localeCompare(b.name, 'zh-CN'));
   } else if (sort === 'steam_desc') {
     results.sort((a, b) => b.steam_price - a.steam_price);
+  } else {
+    // 默认按折扣比升序（最值得买的排前面）
+    results.sort((a, b) => {
+      if (a.discount_ratio == null && b.discount_ratio == null) return 0;
+      if (a.discount_ratio == null) return 1;
+      if (b.discount_ratio == null) return -1;
+      return a.discount_ratio - b.discount_ratio;
+    });
   }
   
   res.json({ success: true, count: results.length, data: results });
@@ -275,6 +290,46 @@ app.get('/api/stats', (req, res) => {
   const totalCost = records.reduce((sum, r) => sum + r.buy_price * r.buy_count, 0);
   const totalSell = records.reduce((sum, r) => sum + (r.sell_price || 0) * r.buy_count, 0);
   res.json({ success: true, data: { total_records: records.length, total_cost: Math.round(totalCost*100)/100, total_sell: Math.round(totalSell*100)/100, profit: Math.round((totalSell-totalCost)*100)/100 } });
+});
+
+// ============ Steam 市场实时价格 ============
+const STEAM_PROXY = 'http://172.18.224.1:7890';  // Windows Clash 代理
+const STEAM_API = 'https://steamcommunity.com/market/priceoverview/';
+
+async function fetchSteamPrice(hashName) {
+  const url = `${STEAM_API}?appid=730&currency=1&market_hash_name=${encodeURIComponent(hashName)}`;
+  // Steam API 不走代理会超时，用 curl 强制走代理
+  const cmd = `curl -s -x "${STEAM_PROXY}" "${url}"`;
+  const output = execSync(cmd, { timeout: 15000 });
+  return JSON.parse(output.toString());
+}
+
+app.get('/api/steam/:hashName', async (req, res) => {
+  const hashName = decodeURIComponent(req.params.hashName);
+  try {
+    const data = await fetchSteamPrice(hashName);
+    if (data.success) {
+      // lowest_price 格式如 "$0.03" → 转换为人民币（乘以7.2）
+      const parseUsd = (s) => {
+        if (!s) return null;
+        const usd = parseFloat(s.replace('$', ''));
+        return Math.round(usd * 7.2 * 100) / 100;
+      };
+      res.json({
+        success: true,
+        steam_success: true,
+        lowest_price: parseUsd(data.lowest_price),
+        median_price: parseUsd(data.median_price),
+        volume: data.volume,
+        hash_name: hashName,
+      });
+    } else {
+      res.json({ success: true, steam_success: false, hash_name: hashName });
+    }
+  } catch (e) {
+    log('WARN', `Steam价格获取失败 [${hashName}]: ${e.message}`);
+    res.json({ success: true, steam_success: false, hash_name: hashName, error: e.message });
+  }
 });
 
 // ============ 启动 ============
